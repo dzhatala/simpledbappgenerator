@@ -9,7 +9,7 @@
         "symfony/twig-bridge": "2.5.*",
         "symfony/form": "2.5.*",
         "symfony/validator": "2.5.*",
-        "symfony/config": "2.5.*",
+        "symfony/config": "5.4.*",
         "symfony/translation": "2.5.*", 
         "symfony/locale": "2.5.*" ,
         "symfony/security-core": "2.5.*",
